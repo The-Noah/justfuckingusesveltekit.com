@@ -1,0 +1,24 @@
+"$schema" = "./node_modules/wrangler/config-schema.json"
+name = "justfuckingusesveltekit"
+main = ".svelte-kit/cloudflare/_worker.js"
+compatibility_date = "2026-03-22"
+
+
+[version_metadata]
+binding = "CF_VERSION_METADATA"
+
+[[routes]]
+pattern = "justfuckingusesveltekit.com"
+custom_domain = true
+
+[placement]
+mode = "smart"
+
+# Assets binding for SvelteKit static files
+[assets]
+binding = "ASSETS"
+directory = ".svelte-kit/cloudflare"
+
+[observability]
+enabled = true
+head_sampling_rate = 1
